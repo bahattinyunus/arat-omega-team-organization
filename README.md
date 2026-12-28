@@ -10,6 +10,10 @@
 ![Arat OMEGA v3.0 Banner](assets/arat_omega_banner.jpg)
 
 # 🛰️ ARAT YILDIRIM v3.0
+
+> *“İnsan bu dünyaya ilim ve dua vasıtasıyla tekemmül etmek için gelmiştir.”*  
+> — **Bediüzzaman Said Nursî**
+
 ### Bilişsel Elektronik Harp (Cognitive EW), Otonom Spektrum Egemenliği & Aldatma Suite'i
 
 [![TEKNOFEST 2026](https://img.shields.io/badge/TEKNOFEST-2026-blue.svg?style=for-the-badge&logo=target)](https://teknofest.org/)
